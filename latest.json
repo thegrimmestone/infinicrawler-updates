@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.9",
-  "version": "1.0.9",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.9.zip",
-  "checksum": "aa1cac6759f8cf19e87b9dc61114a0728ecd7fc3b2008676fb2006cb3ecb0912",
+  "bundleId": "1.0.10",
+  "version": "1.0.10",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.10.zip",
+  "checksum": "ac48c75ab99c9a97f71caad594be2534e4988611c4fadf95c89c1c694163e8fb",
   "minAppVersion": "1.0",
-  "notes": "Main menu with 3 save slots and autosave, weapon pickup via Use, 2 slots with forced drop, end-of-run loses non-starter weapons"
+  "notes": "Mod drop tables: normals 2.5% Common, miniboss Uncommon 85% Rare 15%, section boss Uncommon 67.5% Rare 25% Defiled 7.5%"
 }
