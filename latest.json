@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.3",
-  "version": "1.0.3",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.3.zip",
-  "checksum": "6969973616679926a414cda94aa3624fd8fa71d8ab42dd2650310b0947f934a2",
+  "bundleId": "1.0.4",
+  "version": "1.0.4",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.4.zip",
+  "checksum": "77cecf0d743c1d7263f2c1be79f2238ceafcd33232ac991d4db382d859c02e11",
   "minAppVersion": "1.0",
-  "notes": "OTA rollback fix, pause toggles, left-stick menu cursor, right-stick menu scroll"
+  "notes": "Floor 1 procedurally generated, 7 rooms, shotgunners + swordsmen + snipers, miniboss, treasure room, next-floor and return portals"
 }
