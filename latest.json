@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.11",
-  "version": "1.0.11",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.11.zip",
-  "checksum": "7661528b4b0709c99740584cf7ea81359bb0232d7d88f566c6cb7e01e7114674",
+  "bundleId": "1.0.12",
+  "version": "1.0.12",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.12.zip",
+  "checksum": "db1ee73afaf65eba558ebfd5ffbc2ac600169322142bb950ef2de9be07bc3815",
   "minAppVersion": "1.0",
-  "notes": "0.5s hit invulnerability, context menu scrolling fixed, dummy 1% 100 Souls 0.1% 1 Hatred"
+  "notes": "Dev mode ON badge, dungeon pickup slot rule, Bruiser/Flamer/Hanged Man minibosses, Juggernaut/Incinerator/Dead Maiden bosses, ammo ring by magazine, mod name under gold 5s"
 }
