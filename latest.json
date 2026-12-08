@@ -1,0 +1,8 @@
+{
+  "bundleId": "1.0.0",
+  "version": "1.0.0",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.0.zip",
+  "checksum": "57ba8ab1c2995e7b1c43437ce5e22d798c4d6b79413b485450adb893c538aea8",
+  "minAppVersion": "1.0",
+  "notes": "Initial InfiniCrawler web bundle — hub demo with dungeon Room 1"
+}
