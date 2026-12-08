@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.5",
-  "version": "1.0.5",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.5.zip",
-  "checksum": "1e01c55325cf97ccbc6f47815087bd89967e5403ad10feb86750fa2c82344902",
+  "bundleId": "1.0.6",
+  "version": "1.0.6",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.6.zip",
+  "checksum": "a00e0535594e2a4a7c77e692957f01c692ed67dc38cf6b7785914adb0d559afb",
   "minAppVersion": "1.0",
-  "notes": "Floor 1, doors pulse red while locked and turn green when unlocked, ROOM CLEARED popups removed"
+  "notes": "All banners removed except Dev Mode, menu windows centred with notification-bar double offset, FLOOR x box, render layers, death-respawn fix"
 }
