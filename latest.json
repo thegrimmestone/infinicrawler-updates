@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.8",
-  "version": "1.0.8",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.8.zip",
-  "checksum": "a79e3a297d493d42763d45189d96799d4fe6ceaff06561b9b33c5bc73d9b86d7",
+  "bundleId": "1.0.9",
+  "version": "1.0.9",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.9.zip",
+  "checksum": "aa1cac6759f8cf19e87b9dc61114a0728ecd7fc3b2008676fb2006cb3ecb0912",
   "minAppVersion": "1.0",
-  "notes": "Weapons unlocked for purchase once discovered in dungeon, Hatred only 5 each, Primary/Secondary/Melee tabs in shop and Codex, Fencer mods-only"
+  "notes": "Main menu with 3 save slots and autosave, weapon pickup via Use, 2 slots with forced drop, end-of-run loses non-starter weapons"
 }
