@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.10",
-  "version": "1.0.10",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.10.zip",
-  "checksum": "ac48c75ab99c9a97f71caad594be2534e4988611c4fadf95c89c1c694163e8fb",
+  "bundleId": "1.0.11",
+  "version": "1.0.11",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.11.zip",
+  "checksum": "7661528b4b0709c99740584cf7ea81359bb0232d7d88f566c6cb7e01e7114674",
   "minAppVersion": "1.0",
-  "notes": "Mod drop tables: normals 2.5% Common, miniboss Uncommon 85% Rare 15%, section boss Uncommon 67.5% Rare 25% Defiled 7.5%"
+  "notes": "0.5s hit invulnerability, context menu scrolling fixed, dummy 1% 100 Souls 0.1% 1 Hatred"
 }
