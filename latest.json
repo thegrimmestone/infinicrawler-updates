@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.2",
-  "version": "1.0.2",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.2.zip",
-  "checksum": "bed55f8a0e245bbd8bc38937c61b5fda38d02b0edb859d8aade34d1f464d6902",
+  "bundleId": "1.0.3",
+  "version": "1.0.3",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.3.zip",
+  "checksum": "77414d82c0053af3e7ad5204f2df13b3377bccd555c7c620ce7d2d076ad1e6a5",
   "minAppVersion": "1.0",
-  "notes": "Pause menu reorganized into tabs, Dev Mode and Controls in Settings, keyboard/mouse and controller remapping"
+  "notes": "Pause menu tabs toggle, left-stick menu cursor, OTA ready() fix (readyTimeout 30s, visible OTA status in Settings)"
 }
