@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.12",
-  "version": "1.0.12",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.12.zip",
-  "checksum": "db1ee73afaf65eba558ebfd5ffbc2ac600169322142bb950ef2de9be07bc3815",
+  "bundleId": "1.0.13",
+  "version": "1.0.13",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.13.zip",
+  "checksum": "ec18cef88aa351845284ad05f254f1a31fe7ce16431ac98d5443f33d2cd853ea",
   "minAppVersion": "1.0",
-  "notes": "Dev mode ON badge, dungeon pickup slot rule, Bruiser/Flamer/Hanged Man minibosses, Juggernaut/Incinerator/Dead Maiden bosses, ammo ring by magazine, mod name under gold 5s"
+  "notes": "Combined weapons mod page, square mod cards, Grimoire, Primed Chamber, 10 new melee mods, Rewind/Second Wind swap"
 }
