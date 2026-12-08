@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.1",
-  "version": "1.0.1",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.1.zip",
-  "checksum": "c88f05658f1bfc8a29aeb0109954dd1945c5bc7d7aee7a100396cfa010d3cf9c",
+  "bundleId": "1.0.2",
+  "version": "1.0.2",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.2.zip",
+  "checksum": "bed55f8a0e245bbd8bc38937c61b5fda38d02b0edb859d8aade34d1f464d6902",
   "minAppVersion": "1.0",
-  "notes": "Aim-cluster buttons draggable individually, TEST HIT and FRAMES buttons removed, HUD vitals-only"
+  "notes": "Pause menu reorganized into tabs, Dev Mode and Controls in Settings, keyboard/mouse and controller remapping"
 }
