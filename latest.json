@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.13",
-  "version": "1.0.13",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.13.zip",
-  "checksum": "ec18cef88aa351845284ad05f254f1a31fe7ce16431ac98d5443f33d2cd853ea",
+  "bundleId": "1.0.14",
+  "version": "1.0.14",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.14.zip",
+  "checksum": "1fdff501449441bd6464ac620113f509c95fa407362daeb0846bf3662f026024",
   "minAppVersion": "1.0",
-  "notes": "Combined weapons mod page, square mod cards, Grimoire, Primed Chamber, 10 new melee mods, Rewind/Second Wind swap"
+  "notes": "Combined weapons mod page, Grimoire, Primed Chamber, 10 new melee mods, hub weapon wheel"
 }
