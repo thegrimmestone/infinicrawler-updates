@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.6",
-  "version": "1.0.6",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.6.zip",
-  "checksum": "a00e0535594e2a4a7c77e692957f01c692ed67dc38cf6b7785914adb0d559afb",
+  "bundleId": "1.0.7",
+  "version": "1.0.7",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.7.zip",
+  "checksum": "679bac122c436a8d3ab8556888ce431b75b6277cb792d2663680663a8db47acb",
   "minAppVersion": "1.0",
-  "notes": "All banners removed except Dev Mode, menu windows centred with notification-bar double offset, FLOOR x box, render layers, death-respawn fix"
+  "notes": "Shop every 3rd floor of a section, section boss every 5th, 5-15 gold per kill, pause button hides in menus, pause blackscreen fix, 0.25s post-hit i-frames"
 }
