@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.15",
-  "version": "1.0.15",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.15.zip",
-  "checksum": "b59a45954d3bd53087bb5ea0c2fe1e55cea091a9b772002dc5c71df5652ee640",
+  "bundleId": "1.0.16",
+  "version": "1.0.16",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.16.zip",
+  "checksum": "86cdc2721bfbf71e6365c4fb02f8a4ec6f5d913ec22c6e56362d19184c344417",
   "minAppVersion": "1.0",
-  "notes": "Save-load fix: old saves load again, missing new mods default to Lv1 unowned"
+  "notes": "Mod rack 2x5 hover overlay, mod combining, weapon wheel X instant no charge, Y never opens wheel"
 }
