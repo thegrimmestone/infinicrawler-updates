@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.16",
-  "version": "1.0.16",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.16.zip",
-  "checksum": "86cdc2721bfbf71e6365c4fb02f8a4ec6f5d913ec22c6e56362d19184c344417",
+  "bundleId": "1.0.17",
+  "version": "1.0.17",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.17.zip",
+  "checksum": "ffd7d79c40ffae7a82c440d05949cb70d108c777f4ed065f5c20154241b3c38c",
   "minAppVersion": "1.0",
-  "notes": "Mod rack 2x5 hover overlay, mod combining, weapon wheel X instant no charge, Y never opens wheel"
+  "notes": "Weapon wheel X unconditional, mod-rack snap fix held back for later"
 }
