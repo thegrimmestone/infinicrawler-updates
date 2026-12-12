@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.22",
-  "version": "1.0.22",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.22.zip",
-  "checksum": "76b7d0809a69772e20ee41d8cac4033faa933b24ec3af3d5ef607fe947234a41",
+  "bundleId": "1.0.23",
+  "version": "1.0.23",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.23.zip",
+  "checksum": "47be2709ffce3fba27f824e0a40c9007185610ab26680edabec4bdc9deeb9da5",
   "minAppVersion": "1.0",
-  "notes": "T-Lock retargets on kill and right-stick flick switching"
+  "notes": "Dungeon Souls from minibosses and section bosses, +5% per floor"
 }
