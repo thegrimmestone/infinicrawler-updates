@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.21",
-  "version": "1.0.21",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.21.zip",
-  "checksum": "0cf7699f7fcc88dd63e9ba5016b3e0dea277e05e3b39375570a4ec0a3691a2c7",
+  "bundleId": "1.0.22",
+  "version": "1.0.22",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.22.zip",
+  "checksum": "76b7d0809a69772e20ee41d8cac4033faa933b24ec3af3d5ef607fe947234a41",
   "minAppVersion": "1.0",
-  "notes": "Room-entry fairness: enemy spawn-in delay and line-of-sight aggro"
+  "notes": "T-Lock retargets on kill and right-stick flick switching"
 }
