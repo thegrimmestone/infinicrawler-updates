@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.17",
-  "version": "1.0.17",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.17.zip",
-  "checksum": "ffd7d79c40ffae7a82c440d05949cb70d108c777f4ed065f5c20154241b3c38c",
+  "bundleId": "1.0.18",
+  "version": "1.0.18",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.18.zip",
+  "checksum": "c7fd5e6d34ce3fc3b6d851ba23d6db718c3cfdb124d4184bc4aa56b9be1832c5",
   "minAppVersion": "1.0",
-  "notes": "Weapon wheel X unconditional, mod-rack snap fix held back for later"
+  "notes": "Minimap, blessings and curses chooser, enemy HP scaling, weapon crits and crit mods"
 }
