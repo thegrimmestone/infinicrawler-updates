@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.20",
-  "version": "1.0.20",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.20.zip",
-  "checksum": "3827b3953c65726267a0576596866d27c2262ede2fe9f85a370c12fa5b34c528",
+  "bundleId": "1.0.21",
+  "version": "1.0.21",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.21.zip",
+  "checksum": "0cf7699f7fcc88dd63e9ba5016b3e0dea277e05e3b39375570a4ec0a3691a2c7",
   "minAppVersion": "1.0",
-  "notes": "Crit Chance and Crit Damage on separate lines in Weapon Stats"
+  "notes": "Room-entry fairness: enemy spawn-in delay and line-of-sight aggro"
 }
