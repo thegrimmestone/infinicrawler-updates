@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.24",
-  "version": "1.0.24",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.24.zip",
-  "checksum": "f1c172876c26caadfdfd1386aa30db865fad5a8988d6d44d0546e5ae10ca5aa9",
+  "bundleId": "1.0.25",
+  "version": "1.0.25",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.25.zip",
+  "checksum": "df5ffcf2df01bd25ed5d9c533ac28a465db1cd7745a3874af2744f23f967c78d",
   "minAppVersion": "1.0",
-  "notes": "Rolling Thunder and Storm Caller scale +10% per floor"
+  "notes": "Nine Dummy-wired mods now work in the dungeon"
 }
