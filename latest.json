@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.23",
-  "version": "1.0.23",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.23.zip",
-  "checksum": "47be2709ffce3fba27f824e0a40c9007185610ab26680edabec4bdc9deeb9da5",
+  "bundleId": "1.0.24",
+  "version": "1.0.24",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.24.zip",
+  "checksum": "f1c172876c26caadfdfd1386aa30db865fad5a8988d6d44d0546e5ae10ca5aa9",
   "minAppVersion": "1.0",
-  "notes": "Dungeon Souls from minibosses and section bosses, +5% per floor"
+  "notes": "Rolling Thunder and Storm Caller scale +10% per floor"
 }
