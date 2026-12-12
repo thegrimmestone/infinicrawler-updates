@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.19",
-  "version": "1.0.19",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.19.zip",
-  "checksum": "c0ffc2f5caee2b24964a745e96dd836fa63ed2ec9cd6dfd8bdc7eaf731b3a97d",
+  "bundleId": "1.0.20",
+  "version": "1.0.20",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.20.zip",
+  "checksum": "3827b3953c65726267a0576596866d27c2262ede2fe9f85a370c12fa5b34c528",
   "minAppVersion": "1.0",
-  "notes": "Weapon Stats panel cleanup at the mod bench"
+  "notes": "Crit Chance and Crit Damage on separate lines in Weapon Stats"
 }
