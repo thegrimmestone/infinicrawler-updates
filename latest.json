@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.26",
-  "version": "1.0.26",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.26.zip",
-  "checksum": "46ef7ec02336db98cbc1916110d992ed00bfd70a39d65d311a9fd0c9b6becccb",
+  "bundleId": "1.0.27",
+  "version": "1.0.27",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.27.zip",
+  "checksum": "ad8ea92cce126a22dcf86e01dc1a992e772274704ba4b54fae2f96e924f92272",
   "minAppVersion": "1.0",
-  "notes": "Mod level shown as five dots on mod cards"
+  "notes": "Bulwark Burst, Shockwave, Bleeding Edge, Venom Rounds scale +10% per floor"
 }
