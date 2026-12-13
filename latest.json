@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.29",
-  "version": "1.0.29",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.29.zip",
-  "checksum": "2700f18217826138449227e346c01b13b3a8d77046742e027d80b6eb304e4b32",
+  "bundleId": "1.0.30",
+  "version": "1.0.30",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.30.zip",
+  "checksum": "d8a3c716f505f09a4e42c0a99e17141d19810a4742e00e7559aa38ab174829e5",
   "minAppVersion": "1.0",
-  "notes": "Melee-applicable weapon mods display in melee lists"
+  "notes": "Divider removed; bridge to pre-beta 0.0.x versioning"
 }
