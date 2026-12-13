@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.31",
-  "version": "0.0.31",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/0.0.31.zip",
-  "checksum": "261b4382fb0941ed957698f6f4f8ab696249228d379701397fdc84fea6a86d68",
+  "bundleId": "0.0.32",
+  "version": "0.0.32",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/0.0.32.zip",
+  "checksum": "45ed33169e22d94f6767949d5e61ba2c570f379ec7571d82debcfbdf252ced66",
   "minAppVersion": "1.0",
-  "notes": "Removed applies-to-melee tag; first pre-beta version"
+  "notes": "Mod sorting: rarity and alphabetical, invertible"
 }
