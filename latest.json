@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.27",
-  "version": "1.0.27",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.27.zip",
-  "checksum": "ad8ea92cce126a22dcf86e01dc1a992e772274704ba4b54fae2f96e924f92272",
+  "bundleId": "1.0.28",
+  "version": "1.0.28",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.28.zip",
+  "checksum": "fcced6c6244b982abff8909247f72a574e00c460ea00bfd5b3c4bc49030014c5",
   "minAppVersion": "1.0",
-  "notes": "Bulwark Burst, Shockwave, Bleeding Edge, Venom Rounds scale +10% per floor"
+  "notes": "Executioner and Reaper's Tithe live in dungeon; melee-applicable weapon mods apply to melee"
 }
