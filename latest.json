@@ -1,8 +1,8 @@
 {
-  "bundleId": "1.0.25",
-  "version": "1.0.25",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.25.zip",
-  "checksum": "df5ffcf2df01bd25ed5d9c533ac28a465db1cd7745a3874af2744f23f967c78d",
+  "bundleId": "1.0.26",
+  "version": "1.0.26",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/1.0.26.zip",
+  "checksum": "46ef7ec02336db98cbc1916110d992ed00bfd70a39d65d311a9fd0c9b6becccb",
   "minAppVersion": "1.0",
-  "notes": "Nine Dummy-wired mods now work in the dungeon"
+  "notes": "Mod level shown as five dots on mod cards"
 }
