@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.32",
-  "version": "0.0.32",
-  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/0.0.32.zip",
-  "checksum": "45ed33169e22d94f6767949d5e61ba2c570f379ec7571d82debcfbdf252ced66",
+  "bundleId": "0.0.33",
+  "version": "0.0.33",
+  "url": "https://thegrimmestone.github.io/infinicrawler-updates/bundles/0.0.33.zip",
+  "checksum": "c899b2e1881091f02803e29a2f58d8436ffe56f5d343d396df7c72753f75c3ec",
   "minAppVersion": "1.0",
-  "notes": "Mod sorting: rarity and alphabetical, invertible"
+  "notes": "Grenade scales +10%/floor; roll bomb inflicts Concussed stun, no damage"
 }
